@@ -1,0 +1,6 @@
+{
+  "appId": "pg.ac.dwu.mcsapp",
+  "appName": "MCS Program App",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
